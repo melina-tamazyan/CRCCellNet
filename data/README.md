@@ -22,12 +22,12 @@ No data files are stored in this repository. This page lists every input the scr
 
 | Input | Used by | Source | Put it in |
 |---|---|---|---|
-| `Table_S2_D_modules.xlsx` (D1–D28 gene lists) | 02, 03, 06, 07, 08 | Konecny, Tamazyan et al. 2026, Oncogene, Table S2 (doi:10.1038/s41388-026-03861-2) | `papers/raw/` |
+| `Table_S2_D_modules.xlsx` (D1–D28 gene lists) | 02, 03, 06, 07, 08 | Konecny et al. 2026, Oncogene, Table S2 (doi:10.1038/s41388-026-03861-2) | `papers/raw/` |
 | `Table_S3_DEG_on_vs_pre.xlsx` (ON vs PRE DEGs) | 04, 05, 08 | same paper, Table S3 | `papers/raw/` |
 | `Group Overexpression Spots A.csv` … `F.csv` (LM modules A–F) | 01, 08, 10 | Ashekyan et al. 2023, Cancers 15:3835 | `data/csv/` |
 | `SE_consensus_markers.rds`, `SE_CellStates.rds`, `41586_2026_10452_MOESM3_ESM.xlsx` (spatial ecotypes SE1–SE9) | 07, 08 | Zhang et al. 2026, Nature, supplementary tables (gene lists extracted to `.rds`) | `papers/raw/` |
 | `Spot Lists (1).zip` (`D-Cluster *.csv` spot lists) | 01 | not created by these scripts | `papers/` |
-| `Gene_localization.csv`, `metaGenes_28x40_33x40.csv` (C800 SOM metagenes) | 06 | C800 oposSOM analysis (Konecny, Tamazyan et al. 2026) | `data/csv/` |
+| `Gene_localization.csv`, `metaGenes_28x40_33x40.csv` (C800 SOM metagenes) | 06 | C800 oposSOM analysis (Konecny et al. 2026) | `data/csv/` |
 | `opossom.genesets.RData` (oposSOM gene-set collection) | 01, 09, 13 | oposSOM R package gene-set collection | `data/external/` |
 | `GeneSetCollection_20241108 (2).xlsx` (developmental-potency gene sets) | 01 | `data/external/` |
 
