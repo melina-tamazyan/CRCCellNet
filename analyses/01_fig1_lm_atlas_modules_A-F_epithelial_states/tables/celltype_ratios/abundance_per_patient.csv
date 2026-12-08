@@ -1,0 +1,80 @@
+"fraction","site","patient","celltype","k","n","p"
+"CD45+","pCRC","s0107","B cells",394,1402,0.281027104136947
+"CD45+","pCRC","s0107","Mast cells",100,1402,0.0713266761768902
+"CD45+","pCRC","s0107","Myeloid cells",335,1402,0.238944365192582
+"CD45+","pCRC","s0107","T & NK cells",573,1402,0.408701854493581
+"CD45+","pCRC","s0115","B cells",1936,2668,0.725637181409295
+"CD45+","pCRC","s0115","Mast cells",71,2668,0.0266116941529235
+"CD45+","pCRC","s0115","Myeloid cells",242,2668,0.0907046476761619
+"CD45+","pCRC","s0115","T & NK cells",419,2668,0.157046476761619
+"CD45+","pCRC","s0813","B cells",157,2037,0.0770741286205204
+"CD45+","pCRC","s0813","Mast cells",3,2037,0.00147275405007364
+"CD45+","pCRC","s0813","Myeloid cells",1746,2037,0.857142857142857
+"CD45+","pCRC","s0813","T & NK cells",131,2037,0.0643102601865488
+"CD45+","pCRC","s0920","B cells",48,717,0.0669456066945607
+"CD45+","pCRC","s0920","Mast cells",38,717,0.0529986052998605
+"CD45+","pCRC","s0920","Myeloid cells",422,717,0.588563458856346
+"CD45+","pCRC","s0920","T & NK cells",209,717,0.291492329149233
+"CD45+","pCRC","s1125","B cells",2467,4075,0.605398773006135
+"CD45+","pCRC","s1125","Mast cells",454,4075,0.111411042944785
+"CD45+","pCRC","s1125","Myeloid cells",390,4075,0.0957055214723926
+"CD45+","pCRC","s1125","T & NK cells",764,4075,0.187484662576687
+"CD45+","pCRC","s1231","B cells",1783,2063,0.864275327193408
+"CD45+","pCRC","s1231","Mast cells",3,2063,0.00145419292292777
+"CD45+","pCRC","s1231","Myeloid cells",90,2063,0.0436257876878333
+"CD45+","pCRC","s1231","T & NK cells",187,2063,0.0906446921958313
+"CD45+","LM","s0107","B cells",93,2519,0.036919412465264
+"CD45+","LM","s0107","Mast cells",57,2519,0.0226280269948392
+"CD45+","LM","s0107","Myeloid cells",1314,2519,0.521635569670504
+"CD45+","LM","s0107","T & NK cells",1055,2519,0.418816990869393
+"CD45+","LM","s0115","B cells",37,1987,0.0186210367388022
+"CD45+","LM","s0115","Mast cells",21,1987,0.0105686965274283
+"CD45+","LM","s0115","Myeloid cells",709,1987,0.356819325616507
+"CD45+","LM","s0115","T & NK cells",1220,1987,0.613990941117262
+"CD45+","LM","s0813","B cells",248,2228,0.111310592459605
+"CD45+","LM","s0813","Mast cells",0,2228,0
+"CD45+","LM","s0813","Myeloid cells",1775,2228,0.796678635547576
+"CD45+","LM","s0813","T & NK cells",205,2228,0.0920107719928187
+"CD45+","LM","s0816","B cells",18,614,0.0293159609120521
+"CD45+","LM","s0816","Mast cells",2,614,0.00325732899022801
+"CD45+","LM","s0816","Myeloid cells",280,614,0.456026058631922
+"CD45+","LM","s0816","T & NK cells",314,614,0.511400651465798
+"CD45+","LM","s0920","B cells",24,1389,0.0172786177105832
+"CD45+","LM","s0920","Mast cells",2,1389,0.00143988480921526
+"CD45+","LM","s0920","Myeloid cells",723,1389,0.520518358531317
+"CD45+","LM","s0920","T & NK cells",640,1389,0.460763138948884
+"CD45+","LM","s1125","B cells",278,3534,0.078664402942841
+"CD45+","LM","s1125","Mast cells",191,3534,0.0540464063384267
+"CD45+","LM","s1125","Myeloid cells",365,3534,0.103282399547255
+"CD45+","LM","s1125","T & NK cells",2700,3534,0.764006791171477
+"CD45+","LM","s1231","B cells",25,2925,0.00854700854700855
+"CD45+","LM","s1231","Mast cells",1,2925,0.000341880341880342
+"CD45+","LM","s1231","Myeloid cells",712,2925,0.243418803418803
+"CD45+","LM","s1231","T & NK cells",2187,2925,0.747692307692308
+"Tumor-enriched","pCRC","s0107","Endothelial",31,968,0.0320247933884297
+"Tumor-enriched","pCRC","s0107","Fibroblasts",133,968,0.137396694214876
+"Tumor-enriched","pCRC","s0107","Tumor / Epithelial",804,968,0.830578512396694
+"Tumor-enriched","pCRC","s0813","Endothelial",240,2348,0.10221465076661
+"Tumor-enriched","pCRC","s0813","Fibroblasts",1086,2348,0.46252129471891
+"Tumor-enriched","pCRC","s0813","Tumor / Epithelial",1022,2348,0.43526405451448
+"Tumor-enriched","pCRC","s0920","Endothelial",146,6658,0.0219285070591769
+"Tumor-enriched","pCRC","s0920","Fibroblasts",1604,6658,0.240913187143286
+"Tumor-enriched","pCRC","s0920","Tumor / Epithelial",4908,6658,0.737158305797537
+"Tumor-enriched","pCRC","s1231","Endothelial",200,1622,0.123304562268804
+"Tumor-enriched","pCRC","s1231","Fibroblasts",1262,1622,0.778051787916153
+"Tumor-enriched","pCRC","s1231","Tumor / Epithelial",160,1622,0.0986436498150432
+"Tumor-enriched","LM","s0107","Endothelial",190,679,0.279823269513991
+"Tumor-enriched","LM","s0107","Fibroblasts",426,679,0.62739322533137
+"Tumor-enriched","LM","s0107","Tumor / Epithelial",63,679,0.0927835051546392
+"Tumor-enriched","LM","s0115","Endothelial",266,1850,0.143783783783784
+"Tumor-enriched","LM","s0115","Fibroblasts",1550,1850,0.837837837837838
+"Tumor-enriched","LM","s0115","Tumor / Epithelial",34,1850,0.0183783783783784
+"Tumor-enriched","LM","s0813","Endothelial",221,3000,0.0736666666666667
+"Tumor-enriched","LM","s0813","Fibroblasts",615,3000,0.205
+"Tumor-enriched","LM","s0813","Tumor / Epithelial",2164,3000,0.721333333333333
+"Tumor-enriched","LM","s0920","Endothelial",85,9043,0.00939953555236094
+"Tumor-enriched","LM","s0920","Fibroblasts",312,9043,0.0345018246157249
+"Tumor-enriched","LM","s0920","Tumor / Epithelial",8646,9043,0.956098639831914
+"Tumor-enriched","LM","s1231","Endothelial",785,7240,0.108425414364641
+"Tumor-enriched","LM","s1231","Fibroblasts",6269,7240,0.865883977900552
+"Tumor-enriched","LM","s1231","Tumor / Epithelial",186,7240,0.0256906077348066

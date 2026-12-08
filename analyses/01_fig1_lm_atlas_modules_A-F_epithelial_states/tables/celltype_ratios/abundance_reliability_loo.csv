@@ -1,0 +1,44 @@
+"fraction","celltype","left_out","diff"
+"CD45+","B cells","s0107",-0.50315837089375
+"CD45+","B cells","s0115",-0.419116810498426
+"CD45+","B cells","s0813",-0.570053297890812
+"CD45+","B cells","s0920",-0.499557254661274
+"CD45+","B cells","s1125",-0.447720128736926
+"CD45+","B cells","s1231",-0.402059107564781
+"CD45+","B cells","s0816",-0.475105893341606
+"CD45+","Mast cells","s0107",-0.0321038387096158
+"CD45+","Mast cells","s0115",-0.0389384850921554
+"CD45+","Mast cells","s0813",-0.0398321656406123
+"CD45+","Mast cells","s0920",-0.0318310851429272
+"CD45+","Mast cells","s1125",-0.0170755083688863
+"CD45+","Mast cells","s1231",-0.0388589479495573
+"CD45+","Mast cells","s0816",-0.0329592714921565
+"CD45+","Myeloid cells","s0107",0.110022087244616
+"CD45+","Myeloid cells","s0115",0.101543642572683
+"CD45+","Myeloid cells","s0813",0.181016626739716
+"CD45+","Myeloid cells","s0920",0.144451579366169
+"CD45+","Myeloid cells","s1125",0.153726661298994
+"CD45+","Myeloid cells","s1231",0.133351516153583
+"CD45+","Myeloid cells","s0816",0.135093759501387
+"CD45+","T & NK cells","s0107",0.42524012235875
+"CD45+","T & NK cells","s0115",0.356511653017899
+"CD45+","T & NK cells","s0813",0.428868836791708
+"CD45+","T & NK cells","s0920",0.386936760438032
+"CD45+","T & NK cells","s1125",0.311068975806819
+"CD45+","T & NK cells","s1231",0.307566539360755
+"CD45+","T & NK cells","s0816",0.372971405332376
+"Tumor-enriched","Endothelial","s0107",0.00907499630323078
+"Tumor-enriched","Endothelial","s0813",0.0297213523062287
+"Tumor-enriched","Endothelial","s0920",0.0191132990582162
+"Tumor-enriched","Endothelial","s1231",0.0104833643509358
+"Tumor-enriched","Endothelial","s0115",0.010963923901083
+"Tumor-enriched","Fibroblasts","s0107",0.0420071593102814
+"Tumor-enriched","Fibroblasts","s0813",0.130582900224917
+"Tumor-enriched","Fibroblasts","s0920",0.191437827811832
+"Tumor-enriched","Fibroblasts","s1231",-0.0838182155845109
+"Tumor-enriched","Fibroblasts","s0115",0.0295488212702444
+"Tumor-enriched","Tumor / Epithelial","s0107",-0.0510821556135123
+"Tumor-enriched","Tumor / Epithelial","s0813",-0.160304252531146
+"Tumor-enriched","Tumor / Epithelial","s0920",-0.210551126870048
+"Tumor-enriched","Tumor / Epithelial","s1231",0.0733348512335751
+"Tumor-enriched","Tumor / Epithelial","s0115",-0.0405127451713274

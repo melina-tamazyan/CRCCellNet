@@ -1,0 +1,157 @@
+"patient","site","fraction","celltype","n_epi","n_cells","ratio"
+"s0107","Liver Metastases","CD45+","B cells",63,93,1.476
+"s0107","Liver Metastases","CD45+","Endothelial",63,0,0
+"s0107","Liver Metastases","CD45+","Fibroblasts",63,0,0
+"s0107","Liver Metastases","CD45+","Mast cells",63,57,0.905
+"s0107","Liver Metastases","CD45+","Myeloid cells",63,1314,20.857
+"s0107","Liver Metastases","CD45+","T & NK cells",63,1055,16.746
+"s0115","Liver Metastases","CD45+","B cells",34,37,1.088
+"s0115","Liver Metastases","CD45+","Endothelial",34,0,0
+"s0115","Liver Metastases","CD45+","Fibroblasts",34,0,0
+"s0115","Liver Metastases","CD45+","Mast cells",34,21,0.618
+"s0115","Liver Metastases","CD45+","Myeloid cells",34,709,20.853
+"s0115","Liver Metastases","CD45+","T & NK cells",34,1220,35.882
+"s0813","Liver Metastases","CD45+","B cells",2164,248,0.115
+"s0813","Liver Metastases","CD45+","Endothelial",2164,0,0
+"s0813","Liver Metastases","CD45+","Fibroblasts",2164,0,0
+"s0813","Liver Metastases","CD45+","Mast cells",2164,0,0
+"s0813","Liver Metastases","CD45+","Myeloid cells",2164,1775,0.82
+"s0813","Liver Metastases","CD45+","T & NK cells",2164,205,0.095
+"s0816","Liver Metastases","CD45+","B cells",NA,18,NA
+"s0816","Liver Metastases","CD45+","Endothelial",NA,0,NA
+"s0816","Liver Metastases","CD45+","Fibroblasts",NA,0,NA
+"s0816","Liver Metastases","CD45+","Mast cells",NA,2,NA
+"s0816","Liver Metastases","CD45+","Myeloid cells",NA,280,NA
+"s0816","Liver Metastases","CD45+","T & NK cells",NA,314,NA
+"s0920","Liver Metastases","CD45+","B cells",8646,24,0.003
+"s0920","Liver Metastases","CD45+","Endothelial",8646,0,0
+"s0920","Liver Metastases","CD45+","Fibroblasts",8646,0,0
+"s0920","Liver Metastases","CD45+","Mast cells",8646,2,0
+"s0920","Liver Metastases","CD45+","Myeloid cells",8646,723,0.084
+"s0920","Liver Metastases","CD45+","T & NK cells",8646,640,0.074
+"s1125","Liver Metastases","CD45+","B cells",NA,278,NA
+"s1125","Liver Metastases","CD45+","Endothelial",NA,0,NA
+"s1125","Liver Metastases","CD45+","Fibroblasts",NA,0,NA
+"s1125","Liver Metastases","CD45+","Mast cells",NA,191,NA
+"s1125","Liver Metastases","CD45+","Myeloid cells",NA,365,NA
+"s1125","Liver Metastases","CD45+","T & NK cells",NA,2700,NA
+"s1231","Liver Metastases","CD45+","B cells",186,25,0.134
+"s1231","Liver Metastases","CD45+","Endothelial",186,0,0
+"s1231","Liver Metastases","CD45+","Fibroblasts",186,0,0
+"s1231","Liver Metastases","CD45+","Mast cells",186,1,0.005
+"s1231","Liver Metastases","CD45+","Myeloid cells",186,712,3.828
+"s1231","Liver Metastases","CD45+","T & NK cells",186,2187,11.758
+"s0107","Liver Metastases","Tumor","B cells",63,0,0
+"s0107","Liver Metastases","Tumor","Endothelial",63,190,3.016
+"s0107","Liver Metastases","Tumor","Fibroblasts",63,426,6.762
+"s0107","Liver Metastases","Tumor","Mast cells",63,0,0
+"s0107","Liver Metastases","Tumor","Myeloid cells",63,0,0
+"s0107","Liver Metastases","Tumor","T & NK cells",63,0,0
+"s0115","Liver Metastases","Tumor","B cells",34,0,0
+"s0115","Liver Metastases","Tumor","Endothelial",34,266,7.824
+"s0115","Liver Metastases","Tumor","Fibroblasts",34,1550,45.588
+"s0115","Liver Metastases","Tumor","Mast cells",34,0,0
+"s0115","Liver Metastases","Tumor","Myeloid cells",34,0,0
+"s0115","Liver Metastases","Tumor","T & NK cells",34,0,0
+"s0813","Liver Metastases","Tumor","B cells",2164,0,0
+"s0813","Liver Metastases","Tumor","Endothelial",2164,221,0.102
+"s0813","Liver Metastases","Tumor","Fibroblasts",2164,615,0.284
+"s0813","Liver Metastases","Tumor","Mast cells",2164,0,0
+"s0813","Liver Metastases","Tumor","Myeloid cells",2164,0,0
+"s0813","Liver Metastases","Tumor","T & NK cells",2164,0,0
+"s0816","Liver Metastases","Tumor","B cells",NA,0,NA
+"s0816","Liver Metastases","Tumor","Endothelial",NA,0,NA
+"s0816","Liver Metastases","Tumor","Fibroblasts",NA,0,NA
+"s0816","Liver Metastases","Tumor","Mast cells",NA,0,NA
+"s0816","Liver Metastases","Tumor","Myeloid cells",NA,0,NA
+"s0816","Liver Metastases","Tumor","T & NK cells",NA,0,NA
+"s0920","Liver Metastases","Tumor","B cells",8646,0,0
+"s0920","Liver Metastases","Tumor","Endothelial",8646,85,0.01
+"s0920","Liver Metastases","Tumor","Fibroblasts",8646,312,0.036
+"s0920","Liver Metastases","Tumor","Mast cells",8646,0,0
+"s0920","Liver Metastases","Tumor","Myeloid cells",8646,0,0
+"s0920","Liver Metastases","Tumor","T & NK cells",8646,0,0
+"s1125","Liver Metastases","Tumor","B cells",NA,0,NA
+"s1125","Liver Metastases","Tumor","Endothelial",NA,0,NA
+"s1125","Liver Metastases","Tumor","Fibroblasts",NA,0,NA
+"s1125","Liver Metastases","Tumor","Mast cells",NA,0,NA
+"s1125","Liver Metastases","Tumor","Myeloid cells",NA,0,NA
+"s1125","Liver Metastases","Tumor","T & NK cells",NA,0,NA
+"s1231","Liver Metastases","Tumor","B cells",186,0,0
+"s1231","Liver Metastases","Tumor","Endothelial",186,785,4.22
+"s1231","Liver Metastases","Tumor","Fibroblasts",186,6269,33.704
+"s1231","Liver Metastases","Tumor","Mast cells",186,0,0
+"s1231","Liver Metastases","Tumor","Myeloid cells",186,0,0
+"s1231","Liver Metastases","Tumor","T & NK cells",186,0,0
+"s0107","Primary CRC","CD45+","B cells",804,394,0.49
+"s0107","Primary CRC","CD45+","Endothelial",804,0,0
+"s0107","Primary CRC","CD45+","Fibroblasts",804,0,0
+"s0107","Primary CRC","CD45+","Mast cells",804,100,0.124
+"s0107","Primary CRC","CD45+","Myeloid cells",804,335,0.417
+"s0107","Primary CRC","CD45+","T & NK cells",804,573,0.713
+"s0115","Primary CRC","CD45+","B cells",NA,1936,NA
+"s0115","Primary CRC","CD45+","Endothelial",NA,0,NA
+"s0115","Primary CRC","CD45+","Fibroblasts",NA,0,NA
+"s0115","Primary CRC","CD45+","Mast cells",NA,71,NA
+"s0115","Primary CRC","CD45+","Myeloid cells",NA,242,NA
+"s0115","Primary CRC","CD45+","T & NK cells",NA,419,NA
+"s0813","Primary CRC","CD45+","B cells",1022,157,0.154
+"s0813","Primary CRC","CD45+","Endothelial",1022,0,0
+"s0813","Primary CRC","CD45+","Fibroblasts",1022,0,0
+"s0813","Primary CRC","CD45+","Mast cells",1022,3,0.003
+"s0813","Primary CRC","CD45+","Myeloid cells",1022,1746,1.708
+"s0813","Primary CRC","CD45+","T & NK cells",1022,131,0.128
+"s0920","Primary CRC","CD45+","B cells",4908,48,0.01
+"s0920","Primary CRC","CD45+","Endothelial",4908,0,0
+"s0920","Primary CRC","CD45+","Fibroblasts",4908,0,0
+"s0920","Primary CRC","CD45+","Mast cells",4908,38,0.008
+"s0920","Primary CRC","CD45+","Myeloid cells",4908,422,0.086
+"s0920","Primary CRC","CD45+","T & NK cells",4908,209,0.043
+"s1125","Primary CRC","CD45+","B cells",NA,2467,NA
+"s1125","Primary CRC","CD45+","Endothelial",NA,0,NA
+"s1125","Primary CRC","CD45+","Fibroblasts",NA,0,NA
+"s1125","Primary CRC","CD45+","Mast cells",NA,454,NA
+"s1125","Primary CRC","CD45+","Myeloid cells",NA,390,NA
+"s1125","Primary CRC","CD45+","T & NK cells",NA,764,NA
+"s1231","Primary CRC","CD45+","B cells",160,1783,11.144
+"s1231","Primary CRC","CD45+","Endothelial",160,0,0
+"s1231","Primary CRC","CD45+","Fibroblasts",160,0,0
+"s1231","Primary CRC","CD45+","Mast cells",160,3,0.019
+"s1231","Primary CRC","CD45+","Myeloid cells",160,90,0.562
+"s1231","Primary CRC","CD45+","T & NK cells",160,187,1.169
+"s0107","Primary CRC","Tumor","B cells",804,0,0
+"s0107","Primary CRC","Tumor","Endothelial",804,31,0.039
+"s0107","Primary CRC","Tumor","Fibroblasts",804,133,0.165
+"s0107","Primary CRC","Tumor","Mast cells",804,0,0
+"s0107","Primary CRC","Tumor","Myeloid cells",804,0,0
+"s0107","Primary CRC","Tumor","T & NK cells",804,0,0
+"s0115","Primary CRC","Tumor","B cells",NA,0,NA
+"s0115","Primary CRC","Tumor","Endothelial",NA,0,NA
+"s0115","Primary CRC","Tumor","Fibroblasts",NA,0,NA
+"s0115","Primary CRC","Tumor","Mast cells",NA,0,NA
+"s0115","Primary CRC","Tumor","Myeloid cells",NA,0,NA
+"s0115","Primary CRC","Tumor","T & NK cells",NA,0,NA
+"s0813","Primary CRC","Tumor","B cells",1022,0,0
+"s0813","Primary CRC","Tumor","Endothelial",1022,240,0.235
+"s0813","Primary CRC","Tumor","Fibroblasts",1022,1086,1.063
+"s0813","Primary CRC","Tumor","Mast cells",1022,0,0
+"s0813","Primary CRC","Tumor","Myeloid cells",1022,0,0
+"s0813","Primary CRC","Tumor","T & NK cells",1022,0,0
+"s0920","Primary CRC","Tumor","B cells",4908,0,0
+"s0920","Primary CRC","Tumor","Endothelial",4908,146,0.03
+"s0920","Primary CRC","Tumor","Fibroblasts",4908,1604,0.327
+"s0920","Primary CRC","Tumor","Mast cells",4908,0,0
+"s0920","Primary CRC","Tumor","Myeloid cells",4908,0,0
+"s0920","Primary CRC","Tumor","T & NK cells",4908,0,0
+"s1125","Primary CRC","Tumor","B cells",NA,0,NA
+"s1125","Primary CRC","Tumor","Endothelial",NA,0,NA
+"s1125","Primary CRC","Tumor","Fibroblasts",NA,0,NA
+"s1125","Primary CRC","Tumor","Mast cells",NA,0,NA
+"s1125","Primary CRC","Tumor","Myeloid cells",NA,0,NA
+"s1125","Primary CRC","Tumor","T & NK cells",NA,0,NA
+"s1231","Primary CRC","Tumor","B cells",160,0,0
+"s1231","Primary CRC","Tumor","Endothelial",160,200,1.25
+"s1231","Primary CRC","Tumor","Fibroblasts",160,1262,7.888
+"s1231","Primary CRC","Tumor","Mast cells",160,0,0
+"s1231","Primary CRC","Tumor","Myeloid cells",160,0,0
+"s1231","Primary CRC","Tumor","T & NK cells",160,0,0
