@@ -1,0 +1,4 @@
+"subtype","n","n_doublet","pct_doublet","median_pANN","median_plasma_score"
+"Mast CPA3+",872,53,6.1,0.197,-0.448
+"Mast_Proliferating",60,19,31.7,0.273,2.316
+"Plasma JCHAIN+",6496,38,0.6,0.173,3.083
