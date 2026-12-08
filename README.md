@@ -42,13 +42,12 @@ mcrc-cell-community-networks/
 | [`08_fig10_spatial_transcriptomics`](analyses/08_fig10_spatial_transcriptomics) | Fig. 10: Visium sections C1–C4 and L1–L2 |
 | [`09_supplementary_cell_type_signatures`](analyses/09_supplementary_cell_type_signatures) | Figs. S1, S3: cell-type signature comparison, cell-type UMAPs |
 
-Folder 10 is not part of manuscript version 6.
 
 **Bulk SOM panels are not recomputed here.** The bulk self-organising-map analyses (Fig. 1C; Figs. 2A, 2C; Figs. 3B–C; Fig. 4; pathway-signal-flow panels in Fig. 5 and Fig. S4; metagene hazard ratios in Fig. 8) were done with oposSOM and are described in Ashekyan et al. 2023 (Cancers 15:3835) and Konecny, 2026 (Oncogene, doi:10.1038/s41388-026-03861-2). The SOM-transformed data can be browsed at <http://gondwanaland.izbi.uni-leipzig.de:5978/?dataset=15> (LM) and <http://gondwanaland.izbi.uni-leipzig.de:5978/?dataset=C800> (C800).
 
 ## How to reproduce
 
-1. **Install the software** listed in [`docs/environment.md`](docs/environment.md) (R 4.6.0, Seurat 5, CellChat 2, inferCNV, CytoTRACE2, Monocle 3, and others).
+1. **Install the software** listed in [`docs/environment.md`](docs/environment.md) (R 4.6.0, Seurat 5, CellChat 2, CytoTRACE2, Monocle 3, and others).
 2. **Create a working folder** (`CRC_ROOT`) with this layout:
    ```
    CRC_ROOT/
@@ -85,4 +84,4 @@ Figures are PNG copies of the script outputs. Images over 1.5 MB were down-scale
 
 - Single-cell and spatial transcriptomes: GEO [GSE225857](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225857) (Wang et al. 2023).
 - Liver-metastasis bulk transcriptomes: GEO [GSE159216](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159216).
-- C800 bulk transcriptomes and gene sets: Konecny et al. 2026, Oncogene.
+- C800 gene sets: Konecny et al. 2026, Oncogene.
