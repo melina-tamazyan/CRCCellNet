@@ -1,0 +1,128 @@
+"source","target","pathway_name","prob","pval"
+"B cells","Endothelial","VCAM",0.00187401570664708,0
+"B cells","Fibroblasts","MHC-II",0.00238100975695858,0
+"B cells","Fibroblasts","VCAM",0.00252880978333783,0
+"B cells","Myeloid cells","CCL",0.00344992774190312,0
+"B cells","Myeloid cells","CD99",0.00299921177515957,0
+"B cells","Myeloid cells","MHC-I",0.00227929365321496,0
+"B cells","Myeloid cells","MHC-II",0.0517030164758865,0
+"B cells","T & NK cells","MHC-I",0.16026160884463,0
+"B cells","T & NK cells","MHC-II",0.0365479444131235,0
+"Endothelial","B cells","APP",0.25734049814265,0
+"Endothelial","B cells","CXCL",0.00449522700184708,0
+"Endothelial","B cells","FN1",0.00405716391940777,0
+"Endothelial","B cells","PECAM2",0.0277240081003722,0
+"Endothelial","Endothelial","APP",0.189206677695456,0
+"Endothelial","Endothelial","CXCL",0.00477224045866845,0
+"Endothelial","Endothelial","IGFBP",0.00477885393521319,0
+"Endothelial","Fibroblasts","CXCL",0.00482195364817836,0
+"Endothelial","Fibroblasts","IGFBP",0.00385081880552253,0
+"Endothelial","Fibroblasts","MHC-II",0.010305550287984,0.62
+"Endothelial","Mast cells","APP",0.106637020368032,0
+"Endothelial","Mast cells","CXCL",0.00465508044225629,0
+"Endothelial","Mast cells","IGFBP",0.00401316268214891,0
+"Endothelial","Mast cells","PECAM2",0.0281920381746079,0
+"Endothelial","Myeloid cells","ANGPTL",0.00137718859052745,0
+"Endothelial","Myeloid cells","ANNEXIN",0.0139997725930945,0
+"Endothelial","Myeloid cells","APP",0.479199024513528,0
+"Endothelial","Myeloid cells","CD99",0.0248400261936685,0
+"Endothelial","Myeloid cells","CXCL",0.0361061657875337,0
+"Endothelial","Myeloid cells","GALECTIN",0.00398567606059817,0
+"Endothelial","Myeloid cells","ICAM",0.0834284544017892,0
+"Endothelial","Myeloid cells","IGFBP",0.00419214100399446,0
+"Endothelial","Myeloid cells","JAM",0.00702416694575037,0
+"Endothelial","Myeloid cells","MHC-I",0.00289530004044741,0
+"Endothelial","Myeloid cells","MHC-II",0.0727798405503706,0
+"Endothelial","Myeloid cells","THY1",0.0349791587061228,0
+"Endothelial","T & NK cells","APP",0.229919670525469,0
+"Endothelial","T & NK cells","CXCL",0.0544467793467214,0
+"Endothelial","T & NK cells","ICAM",0.0420639742403883,0
+"Endothelial","T & NK cells","JAM",0.00679863889271978,0
+"Endothelial","T & NK cells","MHC-I",0.194435912792099,0
+"Endothelial","T & NK cells","MHC-II",0.0515980900496553,0
+"Endothelial","Tumor / Epithelial","IGFBP",0.00829459859008267,0
+"Fibroblasts","B cells","APP",0.216813533537968,0
+"Fibroblasts","B cells","CXCL",0.00293078557741961,0
+"Fibroblasts","B cells","FN1",0.026037438962275,0
+"Fibroblasts","Endothelial","APP",0.157139332007479,0
+"Fibroblasts","Endothelial","CXCL",0.00311169338288301,0
+"Fibroblasts","Endothelial","IGFBP",0.00487626244249633,0
+"Fibroblasts","Fibroblasts","CXCL",0.00314416303793635,0
+"Fibroblasts","Fibroblasts","IGFBP",0.00392938564038253,0
+"Fibroblasts","Mast cells","APP",0.0870611787632779,0.01
+"Fibroblasts","Mast cells","CXCL",0.00303517599548304,0
+"Fibroblasts","Mast cells","IGFBP",0.00409502814304878,0
+"Fibroblasts","Myeloid cells","ANGPTL",0.00205006784740135,0
+"Fibroblasts","Myeloid cells","ANNEXIN",0.0119065573532374,0
+"Fibroblasts","Myeloid cells","APP",0.411597411209966,0
+"Fibroblasts","Myeloid cells","CD99",0.0239132058296471,0
+"Fibroblasts","Myeloid cells","COMPLEMENT",0.035347527807556,0
+"Fibroblasts","Myeloid cells","CSF",0.008422114017224,0
+"Fibroblasts","Myeloid cells","CXCL",0.0238034493905694,0
+"Fibroblasts","Myeloid cells","ICAM",0.0159589059332643,0
+"Fibroblasts","Myeloid cells","IGFBP",0.00427764180559712,0
+"Fibroblasts","Myeloid cells","JAM",0.00766643197735266,0
+"Fibroblasts","Myeloid cells","MHC-I",0.00222219322947342,0
+"Fibroblasts","Myeloid cells","THY1",0.197328018704147,0
+"Fibroblasts","T & NK cells","APP",0.19259118406961,0
+"Fibroblasts","T & NK cells","CXCL",0.0361289717116272,0
+"Fibroblasts","T & NK cells","ICAM",0.00789896332540787,0
+"Fibroblasts","T & NK cells","MHC-I",0.160940879513906,0
+"Fibroblasts","Tumor / Epithelial","IGFBP",0.0084630599560223,0
+"Mast cells","Myeloid cells","ANNEXIN",0.0306996297129617,0
+"Mast cells","Myeloid cells","CD99",0.013519110285045,0
+"Mast cells","Myeloid cells","CSF",0.0578708299410488,0
+"Mast cells","Myeloid cells","GALECTIN",0.000654791461702917,0
+"Mast cells","Myeloid cells","ICAM",0.0358502830699599,0
+"Mast cells","Myeloid cells","LAIR1",0.0106811780929609,0
+"Mast cells","Myeloid cells","MHC-I",0.00276119180873066,0
+"Mast cells","T & NK cells","ICAM",0.0178408835535202,0
+"Mast cells","T & NK cells","MHC-I",0.177880755330155,0
+"Myeloid cells","B cells","BAFF",0.0194745411981301,0
+"Myeloid cells","B cells","FN1",0.00297407900525418,0
+"Myeloid cells","B cells","PECAM2",0.00373308692905817,0
+"Myeloid cells","Fibroblasts","MHC-II",0.191487553972427,0
+"Myeloid cells","Mast cells","PECAM2",0.00379768996655736,0
+"Myeloid cells","Myeloid cells","ANNEXIN",0.02022594388998,0
+"Myeloid cells","Myeloid cells","APP",0.0743565475137338,0.495
+"Myeloid cells","Myeloid cells","ApoE",0.0207271911646013,0
+"Myeloid cells","Myeloid cells","CCL",0.0341829608958406,0
+"Myeloid cells","Myeloid cells","CD99",0.0111626327033427,0
+"Myeloid cells","Myeloid cells","GALECTIN",0.0136480199808156,0
+"Myeloid cells","Myeloid cells","ICAM",0.0963288174648217,0
+"Myeloid cells","Myeloid cells","LAIR1",0.029817170267564,0
+"Myeloid cells","Myeloid cells","MHC-I",0.00957017607830068,0
+"Myeloid cells","Myeloid cells","MHC-II",1.14275444722422,0
+"Myeloid cells","T & NK cells","CD86",0.0345651145901668,0
+"Myeloid cells","T & NK cells","ICAM",0.0487415092970068,0
+"Myeloid cells","T & NK cells","MHC-I",0.224658044772321,0
+"Myeloid cells","T & NK cells","MHC-II",0.854440298117021,0
+"T & NK cells","B cells","SIRP",0.00381644374835483,0
+"T & NK cells","Endothelial","CCL",0.0244093850236705,0
+"T & NK cells","Endothelial","PARs",0.00837793557765251,0
+"T & NK cells","Endothelial","SIRP",0.00315274868452771,0
+"T & NK cells","Fibroblasts","MHC-II",0.0130810862038653,0.07
+"T & NK cells","Fibroblasts","PARs",0.0312008525499923,0
+"T & NK cells","Fibroblasts","SIRP",0.00422579864872348,0
+"T & NK cells","Mast cells","SIRP",0.00406261653050501,0
+"T & NK cells","Myeloid cells","ANNEXIN",0.0146219363268705,0
+"T & NK cells","Myeloid cells","CCL",0.0129861834671366,0
+"T & NK cells","Myeloid cells","CD40",0.00763928078340134,0
+"T & NK cells","Myeloid cells","CD99",0.0164660236947877,0
+"T & NK cells","Myeloid cells","MHC-I",0.0128814518507691,0
+"T & NK cells","Myeloid cells","MHC-II",0.0920952347880756,0
+"T & NK cells","Myeloid cells","SIRP",0.010396586644235,0
+"T & NK cells","T & NK cells","MHC-I",0.252585313952507,0
+"T & NK cells","T & NK cells","MHC-II",0.0653613201131433,0
+"T & NK cells","T & NK cells","SIRP",0.00599187088669738,0
+"T & NK cells","Tumor / Epithelial","CEACAM",0.00392660586532264,0
+"T & NK cells","Tumor / Epithelial","SIRP",0.011019615179175,0
+"Tumor / Epithelial","B cells","APP",0.187888254637252,0
+"Tumor / Epithelial","Endothelial","APP",0.134804930744769,0
+"Tumor / Epithelial","Mast cells","APP",0.0738147818368286,0.27
+"Tumor / Epithelial","Myeloid cells","APP",0.361986166258865,0
+"Tumor / Epithelial","Myeloid cells","CD99",0.00909791844876262,0
+"Tumor / Epithelial","Myeloid cells","MHC-I",0.00539118148834266,0
+"Tumor / Epithelial","T & NK cells","APP",0.16621161979557,0
+"Tumor / Epithelial","T & NK cells","JAM",0.0207052993499667,0
+"Tumor / Epithelial","T & NK cells","MHC-I",0.164486379411885,0

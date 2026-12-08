@@ -1,0 +1,202 @@
+"condition","source","target","interaction_name","interaction_name_2","pathway_name","ligand","receptor","prob","pval","pair_count"
+"On-treatment","B cells","Endothelial","ITGA4_ITGB7_VCAM1","VCAM1 - (ITGA4+ITGB7)","VCAM","ITGA4_ITGB7","VCAM1",0.00187401570664708,0,1
+"On-treatment","B cells","Fibroblasts","ITGA4_ITGB7_VCAM1","VCAM1 - (ITGA4+ITGB7)","VCAM","ITGA4_ITGB7","VCAM1",0.00252880978333783,0,2
+"On-treatment","B cells","Fibroblasts","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.00238100975695858,0,2
+"On-treatment","B cells","Myeloid cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0189373374343536,0,6
+"On-treatment","B cells","Myeloid cells","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.0169670359076948,0,6
+"On-treatment","B cells","Myeloid cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.015798643133838,0,6
+"On-treatment","B cells","Myeloid cells","CCL3_CCR1","CCL3 - CCR1","CCL","CCL3","CCR1",0.00344992774190312,0,6
+"On-treatment","B cells","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.00299921177515957,0,6
+"On-treatment","B cells","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00227929365321496,0,6
+"On-treatment","B cells","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.048519134099487,0,8
+"On-treatment","B cells","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0423975894533943,0,8
+"On-treatment","B cells","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0364084067727117,0,8
+"On-treatment","B cells","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0288638425613166,0,8
+"On-treatment","B cells","T & NK cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0133928800748526,0,8
+"On-treatment","B cells","T & NK cells","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.0119923902286703,0,8
+"On-treatment","B cells","T & NK cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0111626741096007,0,8
+"On-treatment","B cells","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.00407263595772022,0,8
+"On-treatment","Endothelial","B cells","APP_CD74","APP - CD74","APP","APP","CD74",0.25734049814265,0,4
+"On-treatment","Endothelial","B cells","PECAM1_CD38","PECAM1 - CD38","PECAM2","PECAM1","CD38",0.0277240081003722,0,4
+"On-treatment","Endothelial","B cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.00449522700184708,0,4
+"On-treatment","Endothelial","B cells","FN1_ITGA4_ITGB7","FN1 - (ITGA4+ITGB7)","FN1","FN1","ITGA4_ITGB7",0.00405716391940777,0,4
+"On-treatment","Endothelial","Endothelial","APP_CD74","APP - CD74","APP","APP","CD74",0.189206677695456,0,3
+"On-treatment","Endothelial","Endothelial","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00477885393521319,0,3
+"On-treatment","Endothelial","Endothelial","CXCL12_ACKR3","CXCL12 - ACKR3","CXCL","CXCL12","ACKR3",0.00477224045866845,0,3
+"On-treatment","Endothelial","Fibroblasts","CXCL12_ACKR3","CXCL12 - ACKR3","CXCL","CXCL12","ACKR3",0.00482195364817836,0,2
+"On-treatment","Endothelial","Fibroblasts","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00385081880552253,0,2
+"On-treatment","Endothelial","Mast cells","APP_CD74","APP - CD74","APP","APP","CD74",0.106637020368032,0,4
+"On-treatment","Endothelial","Mast cells","PECAM1_CD38","PECAM1 - CD38","PECAM2","PECAM1","CD38",0.0281920381746079,0,4
+"On-treatment","Endothelial","Mast cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.00465508044225629,0,4
+"On-treatment","Endothelial","Mast cells","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00401316268214891,0,4
+"On-treatment","Endothelial","Myeloid cells","APP_CD74","APP - CD74","APP","APP","CD74",0.398156141409264,0,17
+"On-treatment","Endothelial","Myeloid cells","APP_TREM2_TYROBP","APP - (TREM2+TYROBP)","APP","APP","TREM2_TYROBP",0.0810428831042649,0,17
+"On-treatment","Endothelial","Myeloid cells","ICAM1_ITGAX_ITGB2","ICAM1 - (ITGAX+ITGB2)","ICAM","ICAM1","ITGAX_ITGB2",0.0521613255503895,0,17
+"On-treatment","Endothelial","Myeloid cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.0361061657875337,0,17
+"On-treatment","Endothelial","Myeloid cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0351106230666547,0,17
+"On-treatment","Endothelial","Myeloid cells","ICAM1_ITGAM_ITGB2","ICAM1 - (ITGAM+ITGB2)","ICAM","ICAM1","ITGAM_ITGB2",0.0312671288513997,0,17
+"On-treatment","Endothelial","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.0248400261936685,0,17
+"On-treatment","Endothelial","Myeloid cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0229114512914549,0,17
+"On-treatment","Endothelial","Myeloid cells","THY1_ITGAX_ITGB2","THY1 - (ITGAX+ITGB2)","THY1","THY1","ITGAX_ITGB2",0.0219734870835956,0,17
+"On-treatment","Endothelial","Myeloid cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.0147577661922611,0,17
+"On-treatment","Endothelial","Myeloid cells","ANXA1_FPR3","ANXA1 - FPR3","ANNEXIN","ANXA1","FPR3",0.0139997725930945,0,17
+"On-treatment","Endothelial","Myeloid cells","THY1_ITGAM_ITGB2","THY1 - (ITGAM+ITGB2)","THY1","THY1","ITGAM_ITGB2",0.0130056716225272,0,17
+"On-treatment","Endothelial","Myeloid cells","JAM3_ITGAM_ITGB2","JAM3 - (ITGAM+ITGB2)","JAM","JAM3","ITGAM_ITGB2",0.00702416694575037,0,17
+"On-treatment","Endothelial","Myeloid cells","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00419214100399446,0,17
+"On-treatment","Endothelial","Myeloid cells","LGALS9_HAVCR2","LGALS9 - HAVCR2","GALECTIN","LGALS9","HAVCR2",0.00398567606059817,0,17
+"On-treatment","Endothelial","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00289530004044741,0,17
+"On-treatment","Endothelial","Myeloid cells","ANGPTL2_TLR4","ANGPTL2 - TLR4","ANGPTL","ANGPTL2","TLR4",0.00137718859052745,0,17
+"On-treatment","Endothelial","T & NK cells","APP_CD74","APP - CD74","APP","APP","CD74",0.229919670525469,0,13
+"On-treatment","Endothelial","T & NK cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.0544467793467214,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0510944426436035,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0509038828919639,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0461815340424845,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0410852505191822,0,13
+"On-treatment","Endothelial","T & NK cells","ICAM1_ITGAL_ITGB2","ICAM1 - (ITGAL+ITGB2)","ICAM","ICAM1","ITGAL_ITGB2",0.0262906557643938,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0249513955533846,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0162226963699182,0,13
+"On-treatment","Endothelial","T & NK cells","ICAM1_ITGAL","ICAM1 - ITGAL","ICAM","ICAM1","ITGAL",0.0157733184759945,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.0104239981263525,0,13
+"On-treatment","Endothelial","T & NK cells","JAM1_ITGAL_ITGB2","JAM1 - (ITGAL+ITGB2)","JAM","F11R","ITGAL_ITGB2",0.00679863889271978,0,13
+"On-treatment","Endothelial","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.00517080269486463,0,13
+"On-treatment","Endothelial","Tumor / Epithelial","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00829459859008267,0,1
+"On-treatment","Fibroblasts","B cells","APP_CD74","APP - CD74","APP","APP","CD74",0.216813533537968,0,3
+"On-treatment","Fibroblasts","B cells","FN1_ITGA4_ITGB7","FN1 - (ITGA4+ITGB7)","FN1","FN1","ITGA4_ITGB7",0.026037438962275,0,3
+"On-treatment","Fibroblasts","B cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.00293078557741961,0,3
+"On-treatment","Fibroblasts","Endothelial","APP_CD74","APP - CD74","APP","APP","CD74",0.157139332007479,0,3
+"On-treatment","Fibroblasts","Endothelial","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00487626244249633,0,3
+"On-treatment","Fibroblasts","Endothelial","CXCL12_ACKR3","CXCL12 - ACKR3","CXCL","CXCL12","ACKR3",0.00311169338288301,0,3
+"On-treatment","Fibroblasts","Fibroblasts","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00392938564038253,0,2
+"On-treatment","Fibroblasts","Fibroblasts","CXCL12_ACKR3","CXCL12 - ACKR3","CXCL","CXCL12","ACKR3",0.00314416303793635,0,2
+"On-treatment","Fibroblasts","Mast cells","APP_CD74","APP - CD74","APP","APP","CD74",0.0870611787632779,0.01,3
+"On-treatment","Fibroblasts","Mast cells","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00409502814304878,0,3
+"On-treatment","Fibroblasts","Mast cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.00303517599548304,0,3
+"On-treatment","Fibroblasts","Myeloid cells","APP_CD74","APP - CD74","APP","APP","CD74",0.345778098970142,0,17
+"On-treatment","Fibroblasts","Myeloid cells","THY1_ITGAX_ITGB2","THY1 - (ITGAX+ITGB2)","THY1","THY1","ITGAX_ITGB2",0.121983843010084,0,17
+"On-treatment","Fibroblasts","Myeloid cells","THY1_ITGAM_ITGB2","THY1 - (ITGAM+ITGB2)","THY1","THY1","ITGAM_ITGB2",0.0753441756940633,0,17
+"On-treatment","Fibroblasts","Myeloid cells","APP_TREM2_TYROBP","APP - (TREM2+TYROBP)","APP","APP","TREM2_TYROBP",0.0658193122398242,0,17
+"On-treatment","Fibroblasts","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.0239132058296471,0,17
+"On-treatment","Fibroblasts","Myeloid cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.0238034493905694,0,17
+"On-treatment","Fibroblasts","Myeloid cells","C3_ITGAX_ITGB2","C3 - (ITGAX+ITGB2)","COMPLEMENT","C3","ITGAX_ITGB2",0.0204329053693556,0,17
+"On-treatment","Fibroblasts","Myeloid cells","C3_ITGAM_ITGB2","C3 - (ITGAM+ITGB2)","COMPLEMENT","C3","ITGAM_ITGB2",0.0120860620886795,0,17
+"On-treatment","Fibroblasts","Myeloid cells","ANXA1_FPR3","ANXA1 - FPR3","ANNEXIN","ANXA1","FPR3",0.0119065573532374,0,17
+"On-treatment","Fibroblasts","Myeloid cells","ICAM1_ITGAX_ITGB2","ICAM1 - (ITGAX+ITGB2)","ICAM","ICAM1","ITGAX_ITGB2",0.0100436911282129,0,17
+"On-treatment","Fibroblasts","Myeloid cells","CSF1_CSF1R","CSF1 - CSF1R","CSF","CSF1","CSF1R",0.008422114017224,0,17
+"On-treatment","Fibroblasts","Myeloid cells","JAM3_ITGAM_ITGB2","JAM3 - (ITGAM+ITGB2)","JAM","JAM3","ITGAM_ITGB2",0.00766643197735266,0,17
+"On-treatment","Fibroblasts","Myeloid cells","ICAM1_ITGAM_ITGB2","ICAM1 - (ITGAM+ITGB2)","ICAM","ICAM1","ITGAM_ITGB2",0.00591521480505136,0,17
+"On-treatment","Fibroblasts","Myeloid cells","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.00427764180559712,0,17
+"On-treatment","Fibroblasts","Myeloid cells","C3_C3AR1","C3 - C3AR1","COMPLEMENT","C3","C3AR1",0.00282856034952091,0,17
+"On-treatment","Fibroblasts","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00222219322947342,0,17
+"On-treatment","Fibroblasts","Myeloid cells","ANGPTL2_TLR4","ANGPTL2 - TLR4","ANGPTL","ANGPTL2","TLR4",0.00205006784740135,0,17
+"On-treatment","Fibroblasts","T & NK cells","APP_CD74","APP - CD74","APP","APP","CD74",0.19259118406961,0,9
+"On-treatment","Fibroblasts","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.045277992318247,0,9
+"On-treatment","Fibroblasts","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0434902113249792,0,9
+"On-treatment","Fibroblasts","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0424834292133602,0,9
+"On-treatment","Fibroblasts","T & NK cells","CXCL12_CXCR4","CXCL12 - CXCR4","CXCL","CXCL12","CXCR4",0.0361289717116272,0,9
+"On-treatment","Fibroblasts","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0257184587868864,0,9
+"On-treatment","Fibroblasts","T & NK cells","ICAM1_ITGAL_ITGB2","ICAM1 - (ITGAL+ITGB2)","ICAM","ICAM1","ITGAL_ITGB2",0.00495311886577259,0,9
+"On-treatment","Fibroblasts","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.00397078787043323,0,9
+"On-treatment","Fibroblasts","T & NK cells","ICAM1_ITGAL","ICAM1 - ITGAL","ICAM","ICAM1","ITGAL",0.00294584445963528,0,9
+"On-treatment","Fibroblasts","Tumor / Epithelial","IGFBP3_TMEM219","IGFBP3 - TMEM219","IGFBP","IGFBP3","TMEM219",0.0084630599560223,0,1
+"On-treatment","Mast cells","Myeloid cells","CSF1_CSF1R","CSF1 - CSF1R","CSF","CSF1","CSF1R",0.0578708299410488,0,8
+"On-treatment","Mast cells","Myeloid cells","ANXA1_FPR3","ANXA1 - FPR3","ANNEXIN","ANXA1","FPR3",0.0306996297129617,0,8
+"On-treatment","Mast cells","Myeloid cells","ICAM1_ITGAX_ITGB2","ICAM1 - (ITGAX+ITGB2)","ICAM","ICAM1","ITGAX_ITGB2",0.0225188112171275,0,8
+"On-treatment","Mast cells","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.013519110285045,0,8
+"On-treatment","Mast cells","Myeloid cells","ICAM1_ITGAM_ITGB2","ICAM1 - (ITGAM+ITGB2)","ICAM","ICAM1","ITGAM_ITGB2",0.0133314718528325,0,8
+"On-treatment","Mast cells","Myeloid cells","LAIR1_LILRB4","LAIR1 - LILRB4","LAIR1","LAIR1","LILRB4",0.0106811780929609,0,8
+"On-treatment","Mast cells","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00276119180873066,0,8
+"On-treatment","Mast cells","Myeloid cells","LGALS9_HAVCR2","LGALS9 - HAVCR2","GALECTIN","LGALS9","HAVCR2",0.000654791461702917,0,8
+"On-treatment","Mast cells","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0473522962160089,0,7
+"On-treatment","Mast cells","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0468524674189794,0,7
+"On-treatment","Mast cells","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0420685145315255,0,7
+"On-treatment","Mast cells","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0366756610384729,0,7
+"On-treatment","Mast cells","T & NK cells","ICAM1_ITGAL_ITGB2","ICAM1 - (ITGAL+ITGB2)","ICAM","ICAM1","ITGAL_ITGB2",0.0111767009142099,0,7
+"On-treatment","Mast cells","T & NK cells","ICAM1_ITGAL","ICAM1 - ITGAL","ICAM","ICAM1","ITGAL",0.00666418263931026,0,7
+"On-treatment","Mast cells","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.00493181612516888,0,7
+"On-treatment","Myeloid cells","B cells","TNFSF13B_TNFRSF17","TNFSF13B - TNFRSF17","BAFF","TNFSF13B","TNFRSF17",0.0194745411981301,0,3
+"On-treatment","Myeloid cells","B cells","PECAM1_CD38","PECAM1 - CD38","PECAM2","PECAM1","CD38",0.00373308692905817,0,3
+"On-treatment","Myeloid cells","B cells","FN1_ITGA4_ITGB7","FN1 - (ITGA4+ITGB7)","FN1","FN1","ITGA4_ITGB7",0.00297407900525418,0,3
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0483092131505476,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0401061624561167,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.0362800346678346,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.0259141434468032,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DMB_CD4","HLA-DMB - CD4","MHC-II","HLA-DMB","CD4",0.0202957343312927,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DMA_CD4","HLA-DMA - CD4","MHC-II","HLA-DMA","CD4",0.0169401346941271,0,7
+"On-treatment","Myeloid cells","Fibroblasts","HLA-DOA_CD4","HLA-DOA - CD4","MHC-II","HLA-DOA","CD4",0.00364213122570455,0,7
+"On-treatment","Myeloid cells","Mast cells","PECAM1_CD38","PECAM1 - CD38","PECAM2","PECAM1","CD38",0.00379768996655736,0,1
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.26852060908251,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.23204208376241,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.213987234704386,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.161347766830307,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DMB_CD4","HLA-DMB - CD4","MHC-II","HLA-DMB","CD4",0.130293804246889,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DMA_CD4","HLA-DMA - CD4","MHC-II","HLA-DMA","CD4",0.110808624803157,0,18
+"On-treatment","Myeloid cells","Myeloid cells","ICAM1_ITGAX_ITGB2","ICAM1 - (ITGAX+ITGB2)","ICAM","ICAM1","ITGAX_ITGB2",0.0601505483472215,0,18
+"On-treatment","Myeloid cells","Myeloid cells","ICAM1_ITGAM_ITGB2","ICAM1 - (ITGAM+ITGB2)","ICAM","ICAM1","ITGAM_ITGB2",0.0361782691176003,0,18
+"On-treatment","Myeloid cells","Myeloid cells","LAIR1_LILRB4","LAIR1 - LILRB4","LAIR1","LAIR1","LILRB4",0.029817170267564,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-DOA_CD4","HLA-DOA - CD4","MHC-II","HLA-DOA","CD4",0.02575432379456,0,18
+"On-treatment","Myeloid cells","Myeloid cells","APOE_TREM2_TYROBP","APOE - TREM2","ApoE","APOE","TREM2_TYROBP",0.0207271911646013,0,18
+"On-treatment","Myeloid cells","Myeloid cells","CCL3_CCR1","CCL3 - CCR1","CCL","CCL3","CCR1",0.0206471249572598,0,18
+"On-treatment","Myeloid cells","Myeloid cells","ANXA1_FPR3","ANXA1 - FPR3","ANNEXIN","ANXA1","FPR3",0.02022594388998,0,18
+"On-treatment","Myeloid cells","Myeloid cells","LGALS9_HAVCR2","LGALS9 - HAVCR2","GALECTIN","LGALS9","HAVCR2",0.0136480199808156,0,18
+"On-treatment","Myeloid cells","Myeloid cells","CCL3L1_CCR1","CCL3L1 - CCR1","CCL","CCL3L1","CCR1",0.0135358359385808,0,18
+"On-treatment","Myeloid cells","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.0111626327033427,0,18
+"On-treatment","Myeloid cells","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00957017607830068,0,18
+"On-treatment","Myeloid cells","Myeloid cells","APP_TREM2_TYROBP","APP - (TREM2+TYROBP)","APP","APP","TREM2_TYROBP",0.00920488286899028,0,18
+"On-treatment","Myeloid cells","T & NK cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.205186329215267,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.175250398538613,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.160689807047568,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DQA1_CD4","HLA-DQA1 - CD4","MHC-II","HLA-DQA1","CD4",0.119173329228749,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DMB_CD4","HLA-DMB - CD4","MHC-II","HLA-DMB","CD4",0.0953139879084345,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DMA_CD4","HLA-DMA - CD4","MHC-II","HLA-DMA","CD4",0.0805753211015104,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0619583485312323,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0571102080759294,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0487999175331829,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0397873600608193,0,16
+"On-treatment","Myeloid cells","T & NK cells","ICAM1_ITGAL_ITGB2","ICAM1 - (ITGAL+ITGB2)","ICAM","ICAM1","ITGAL_ITGB2",0.0304447048327122,0,16
+"On-treatment","Myeloid cells","T & NK cells","ICAM1_ITGAL","ICAM1 - ITGAL","ICAM","ICAM1","ITGAL",0.0182968044642947,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-DOA_CD4","HLA-DOA - CD4","MHC-II","HLA-DOA","CD4",0.0182511250768798,0,16
+"On-treatment","Myeloid cells","T & NK cells","CD86_CTLA4","CD86 - CTLA4","CD86","CD86","CTLA4",0.0180533685826297,0,16
+"On-treatment","Myeloid cells","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.0170022105711574,0,16
+"On-treatment","Myeloid cells","T & NK cells","CD86_CD28","CD86 - CD28","CD86","CD86","CD28",0.0165117460075372,0,16
+"On-treatment","T & NK cells","B cells","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.00381644374835483,0,1
+"On-treatment","T & NK cells","Endothelial","CCL5_ACKR1","CCL5 - ACKR1","CCL","CCL5","ACKR1",0.0244093850236705,0,3
+"On-treatment","T & NK cells","Endothelial","GZMA_F2R","GZMA - F2R","PARs","GZMA","F2R",0.00837793557765251,0,3
+"On-treatment","T & NK cells","Endothelial","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.00315274868452771,0,3
+"On-treatment","T & NK cells","Fibroblasts","GZMA_F2R","GZMA - F2R","PARs","GZMA","F2R",0.0312008525499923,0,4
+"On-treatment","T & NK cells","Fibroblasts","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0044368057356352,0.04,4
+"On-treatment","T & NK cells","Fibroblasts","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.00440895744687603,0,4
+"On-treatment","T & NK cells","Fibroblasts","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.00422579864872348,0,4
+"On-treatment","T & NK cells","Mast cells","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.00406261653050501,0,1
+"On-treatment","T & NK cells","Myeloid cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0312224568733947,0,9
+"On-treatment","T & NK cells","Myeloid cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.0310317247903704,0,9
+"On-treatment","T & NK cells","Myeloid cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0298410531243105,0,9
+"On-treatment","T & NK cells","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.0164660236947877,0,9
+"On-treatment","T & NK cells","Myeloid cells","ANXA1_FPR3","ANXA1 - FPR3","ANNEXIN","ANXA1","FPR3",0.0146219363268705,0,9
+"On-treatment","T & NK cells","Myeloid cells","CCL5_CCR1","CCL5 - CCR1","CCL","CCL5","CCR1",0.0129861834671366,0,9
+"On-treatment","T & NK cells","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.0128814518507691,0,9
+"On-treatment","T & NK cells","Myeloid cells","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.010396586644235,0,9
+"On-treatment","T & NK cells","Myeloid cells","CD40LG_ITGAM_ITGB2","CD40LG - (ITGAM+ITGB2)","CD40","CD40LG","ITGAM_ITGB2",0.00763928078340134,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0636168576557251,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0615004252526493,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0570976105385008,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0475447172226494,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.0228257032829821,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-DPA1_CD4","HLA-DPA1 - CD4","MHC-II","HLA-DPA1","CD4",0.0221624259383287,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-DPB1_CD4","HLA-DPB1 - CD4","MHC-II","HLA-DPB1","CD4",0.0220257815431883,0,9
+"On-treatment","T & NK cells","T & NK cells","HLA-DRA_CD4","HLA-DRA - CD4","MHC-II","HLA-DRA","CD4",0.0211731126316263,0,9
+"On-treatment","T & NK cells","T & NK cells","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.00599187088669738,0,9
+"On-treatment","T & NK cells","Tumor / Epithelial","SIRPG_CD47","SIRPG - CD47","SIRP","SIRPG","CD47",0.011019615179175,0,2
+"On-treatment","T & NK cells","Tumor / Epithelial","CD8A_CEACAM5","CD8A - CEACAM5","CEACAM","CD8A","CEACAM5",0.00392660586532264,0,2
+"On-treatment","Tumor / Epithelial","B cells","APP_CD74","APP - CD74","APP","APP","CD74",0.187888254637252,0,1
+"On-treatment","Tumor / Epithelial","Endothelial","APP_CD74","APP - CD74","APP","APP","CD74",0.134804930744769,0,1
+"On-treatment","Tumor / Epithelial","Myeloid cells","APP_CD74","APP - CD74","APP","APP","CD74",0.306378153407676,0,4
+"On-treatment","Tumor / Epithelial","Myeloid cells","APP_TREM2_TYROBP","APP - (TREM2+TYROBP)","APP","APP","TREM2_TYROBP",0.0556080128511891,0,4
+"On-treatment","Tumor / Epithelial","Myeloid cells","CD99_PILRA","CD99 - PILRA","CD99","CD99","PILRA",0.00909791844876262,0,4
+"On-treatment","Tumor / Epithelial","Myeloid cells","HLA-F_LILRB1","HLA-F - LILRB1","MHC-I","HLA-F","LILRB1",0.00539118148834266,0,4
+"On-treatment","Tumor / Epithelial","T & NK cells","APP_CD74","APP - CD74","APP","APP","CD74",0.16621161979557,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","HLA-B_CD8A","HLA-B - CD8A","MHC-I","HLA-B","CD8A",0.0470686082048814,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","HLA-A_CD8A","HLA-A - CD8A","MHC-I","HLA-A","CD8A",0.0466867330055458,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","HLA-C_CD8A","HLA-C - CD8A","MHC-I","HLA-C","CD8A",0.0346585513756102,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","HLA-E_CD8A","HLA-E - CD8A","MHC-I","HLA-E","CD8A",0.0264631193637547,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","JAM1_ITGAL_ITGB2","JAM1 - (ITGAL+ITGB2)","JAM","F11R","ITGAL_ITGB2",0.0207052993499667,0,7
+"On-treatment","Tumor / Epithelial","T & NK cells","HLA-F_CD8A","HLA-F - CD8A","MHC-I","HLA-F","CD8A",0.00960936746209338,0,7
