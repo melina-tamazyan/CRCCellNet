@@ -2,7 +2,7 @@
 
 **Manuscript:** Fig. 2B,D,E; Fig. 3A,D (bulk panels 2A,2C,3B,3C: see bulk SOM note)
 
-Panels 2A, 2C, 3B and 3C (C800 bulk SOM heatmap, module sizes, molecular types, response and survival associations) come from the bulk SOM analysis (Konecny, Tamazyan et al. 2026, Oncogene; oposSOM browser) and are not recomputed here. D-module gene lists: Table S2 of that paper (`papers/raw/Table_S2_D_modules.xlsx`).
+Panels 2A, 2C, 3B and 3C (C800 bulk SOM heatmap, module sizes, molecular types, response and survival associations) come from the bulk SOM analysis (Konecny et al. 2026, Oncogene; oposSOM browser) and are not recomputed here. D-module gene lists: Table S2 of that paper (`papers/raw/Table_S2_D_modules.xlsx`).
 
 ## Run order
 
