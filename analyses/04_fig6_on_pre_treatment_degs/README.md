@@ -2,7 +2,7 @@
 
 **Manuscript:** Fig. 6A-D
 
-ON-vs-PRE DEGs: Table S3 of Konecny, Tamazyan et al. 2026 (`papers/raw/Table_S3_DEG_on_vs_pre.xlsx`). Scores are averaged per cell type x patient x tissue before testing (pseudobulk, one-sample t-test, BH correction), as described in the Methods; `pseudobulk_edger_vs_ttest.R` compares this with edgeR-QLF.
+ON-vs-PRE DEGs: Table S3 of Konecny et al. 2026 (`papers/raw/Table_S3_DEG_on_vs_pre.xlsx`). Scores are averaged per cell type x patient x tissue before testing (pseudobulk, one-sample t-test, BH correction), as described in the Methods; `pseudobulk_edger_vs_ttest.R` compares this with edgeR-QLF.
 
 ## Run order
 
