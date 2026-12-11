@@ -2,7 +2,7 @@
 
 **Manuscript:** Methods; Table S1; basis of all single-cell figures
 
-These scripts document how the canonical single-cell object `data/rds/wang_subtypes_umap.rds` (61,566 cells, 7 compartments, 54 subtypes in `subtype_final`) was built from GEO GSE225857. They were developed iteratively, so some steps read intermediate objects written by earlier scripts; the order below is the order they were run. The starting object `wang_lm_crc_origannot.rds` is the GSE225857 count matrix with the authors' original annotation; no ambient-RNA correction was applied in this project. `wang_subtypes_umap_filtered.rds` (41 subtypes, 61,339 cells) is written by `filter_assigned_subtypes.R`.
+These scripts document how the canonical single-cell object `data/rds/wang_subtypes_umap.rds` (61,566 cells, 7 compartments, 54 subtypes in `subtype_final`) was built from GEO GSE225857. They were developed iteratively, so some steps read intermediate objects written by earlier scripts; the order below is the order they were run. The starting object `wang_lm_crc_origannot.rds` is the GSE225857 count matrix with the authors' original annotation. `wang_subtypes_umap_filtered.rds` (41 subtypes, 61,339 cells) is written by `filter_assigned_subtypes.R`.
 
 ## Quick start: rebuild the final object from GEO
 
